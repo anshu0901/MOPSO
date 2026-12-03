@@ -1,0 +1,55 @@
+config: {'outer': 3, 'inner': 3, 'pop': 8, 'iters': 8, 'max_iter': 100, 'reps': 1} 
+
+dataset,classifier,optimizer,acc_mean,acc_std,f1_mean,paper_acc,diff_vs_paper
+zoo,ann,MOQPSO,94.1,2.4,81.3,93.8,+0.3
+zoo,ann,MOPSO,95.1,2.8,83.2,63.8,+31.3
+zoo,ann,GWO,95.1,2.8,83.2,78.5,+16.6
+zoo,ann,ACO,95.1,2.8,83.2,72.4,+22.7
+zoo,svm,MOQPSO,91.1,4.8,73.5,92.4,-1.3
+zoo,svm,MOPSO,91.1,4.8,73.5,42.48,+48.7
+zoo,svm,GWO,91.1,4.8,73.5,67.8,+23.3
+zoo,svm,ACO,91.1,4.8,73.5,67.5,+23.6
+breast,ann,MOQPSO,97.4,0.4,97.2,95.4,+2.0
+breast,ann,MOPSO,96.9,0.5,96.5,64.2,+32.7
+breast,ann,GWO,97.1,0.2,96.9,92.3,+4.8
+breast,ann,ACO,97.0,0.4,96.7,93.5,+3.5
+breast,svm,MOQPSO,96.7,0.7,96.4,84.7,+12.0
+breast,svm,MOPSO,96.6,0.6,96.2,60.2,+36.4
+breast,svm,GWO,96.7,0.7,96.4,63.8,+32.9
+breast,svm,ACO,96.7,0.7,96.4,67.5,+29.2
+arrhythmia,ann,MOQPSO,67.3,0.0,29.4,83.5,-16.2
+arrhythmia,ann,MOPSO,65.9,0.4,30.2,65.1,+0.8
+arrhythmia,ann,GWO,65.9,0.4,30.2,62.5,+3.4
+arrhythmia,ann,ACO,65.9,0.4,30.2,68.7,-2.8
+arrhythmia,svm,MOQPSO,65.3,0.2,29.8,82.3,-17.0
+arrhythmia,svm,MOPSO,65.3,0.2,29.9,58.5,+6.8
+arrhythmia,svm,GWO,65.3,0.2,29.8,52.4,+12.9
+arrhythmia,svm,ACO,65.3,0.2,29.8,48.5,+16.8
+german,ann,MOQPSO,74.0,3.2,67.4,93.3,-19.3
+german,ann,MOPSO,73.4,2.0,67.0,62.5,+10.9
+german,ann,GWO,73.2,2.2,67.4,86.4,-13.2
+german,ann,ACO,73.2,2.2,67.4,72.3,+0.9
+german,svm,MOQPSO,74.0,2.2,66.2,80.4,-6.4
+german,svm,MOPSO,74.2,2.4,66.3,64.6,+9.6
+german,svm,GWO,74.2,2.4,66.3,46.7,+27.5
+german,svm,ACO,74.2,2.4,66.3,71.4,+2.8
+yeast,ann,MOQPSO,59.4,0.5,57.0,94.2,-34.8
+yeast,ann,MOPSO,60.0,1.1,57.3,92.3,-32.3
+yeast,ann,GWO,59.7,0.2,57.6,85.5,-25.8
+yeast,ann,ACO,59.7,0.2,57.6,63.5,-3.8
+yeast,svm,MOQPSO,59.0,0.9,54.7,54.6,+4.4
+yeast,svm,MOPSO,59.5,0.5,57.4,95.6,-36.1
+yeast,svm,GWO,59.0,0.9,54.7,80.2,-21.2
+yeast,svm,ACO,59.1,1.0,54.9,64.6,-5.5
+
+MOQPSO rank by accuracy among the 4 optimizers (1 = best):
+  zoo|ann          MOPSO 95.1 > GWO 95.1 > ACO 95.1 > MOQPSO 94.1
+  zoo|svm          MOQPSO 91.1 > MOPSO 91.1 > GWO 91.1 > ACO 91.1
+  breast|ann       MOQPSO 97.4 > GWO 97.1 > ACO 97.0 > MOPSO 96.9
+  breast|svm       MOQPSO 96.7 > GWO 96.7 > ACO 96.7 > MOPSO 96.6
+  arrhythmia|ann   MOQPSO 67.3 > MOPSO 65.9 > GWO 65.9 > ACO 65.9
+  arrhythmia|svm   MOQPSO 65.3 > MOPSO 65.3 > GWO 65.3 > ACO 65.3
+  german|ann       MOQPSO 74.0 > MOPSO 73.4 > GWO 73.2 > ACO 73.2
+  german|svm       MOPSO 74.2 > GWO 74.2 > ACO 74.2 > MOQPSO 74.0
+  yeast|ann        MOPSO 60.0 > GWO 59.7 > ACO 59.7 > MOQPSO 59.4
+  yeast|svm        MOPSO 59.5 > ACO 59.1 > MOQPSO 59.0 > GWO 59.0
