@@ -1,7 +1,9 @@
 # Datasets
 
-Copies of six public datasets from the UCI Machine Learning Repository (https://archive.ics.uci.edu), downloaded
-from archive.ics.uci.edu/ml/machine-learning-databases/. `python -m moqpso_ann.data` re-downloads any missing file.
+Public datasets from the UCI Machine Learning Repository (https://archive.ics.uci.edu), downloaded from
+archive.ics.uci.edu/ml/machine-learning-databases/. This folder holds copies of breast, german, yeast and zoo.
+The two large files (arrhythmia.data, spambase.data) are not in this repo; `python -m moqpso_ann.data` downloads
+them (and any other missing file) automatically.
 
 Arrhythmia, Breast Cancer Wisconsin (Original), Statlog German Credit, Spambase, Yeast, Zoo.
 
